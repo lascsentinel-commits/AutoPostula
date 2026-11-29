@@ -1,4 +1,4 @@
-playwright>=1.51.0
+playwright>=1.65.2
 google-genai>=1.10.0
 pydantic>=2.10.0
 python-dotenv>=1.2.2
