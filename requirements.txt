@@ -1,7 +1,7 @@
 playwright>=1.65.3
 google-genai>=3.6.1
 pydantic>=2.10.0
-python-dotenv>=1.2.2
+python-dotenv>=1.2.4
 requests>=2.34.2
 beautifulsoup4>=4.12.3
 edge-tts>=7.0.0
